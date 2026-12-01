@@ -29,17 +29,18 @@ Custom Software & Automation
 WhatsApp Automation
 
 04 · MANIFESTO
-Brand, website, ads and software, built by one team.
+Brand, website, ads and software, built under one roof.
 See a concept for your business before you decide.
 Built for Indian businesses, finished to a global standard.
 
-05 · TOLERANCES
-Clear limits.
-No ready-made templates. No prices on this site. Every project gets a written plan.
-T1 Made to order.
-T2 No ready-made templates.
-T3 No prices on this site.
-T4 Private by default.
+05 · THE STUDIO
+THE STUDIO
+One studio. Brand to software.
+J&J Intelligence is an AI-first studio based in India. We build what a business needs to sell online: the brand, the website, the ads and the software behind them.
+01 Talk: Tell us about your business on WhatsApp.
+02 Plan: You get a written plan and a concept.
+03 Build: We design and build, with AI for speed.
+04 Launch: You see a private demo, then we go live.
 
 06 · SELECTED BUILDS
 Selected builds.
@@ -104,17 +105,18 @@ Eight services. One root.
 08 WhatsApp Automation — Replies, reminders and order updates, sent on WhatsApp for you.
 
 /services · 05 · Meta Ads
-RESEARCH — We study your product, your buyers and your market.
-OFFER — We agree one clear reason for people to buy.
-CREATIVES — Posters, videos and customer-style clips, made for each campaign.
-AUDIENCES — Groups built from your customers and your market.
-TESTING — Many creatives run together. Budget moves to the ones that work.
-REPORTING — One clear report, in plain language.
+01 Research
+02 Offer and angles
+03 Creatives
+04 Tracking
+05 Testing
+06 Scaling and reporting
 See it on the work page → /work#meta-ads
 
 /services · 02 · BEFORE WE BEGIN
 Before we begin.
 Who it is for. For shops, factories, hotels, creators and new brands.
+What we do not do. No ready-made templates. No prices on this site. Every project gets a written plan.
 
 /services · 03 · HOW A PROJECT RUNS
 How a project runs.
@@ -194,8 +196,16 @@ Reyansh Bhatia — AI influencer no. 011 — AI-generated · fictional people �
 Self-initiated concept work. Not commissioned by or affiliated with the brands shown.
 
 /work · 05 · META ADS
-We make the ads. Then we run them.
-One studio plans, makes and runs them. Shown here with our own brands.
+META ADS
+Ads that are planned, tested and scaled, not just boosted.
+We plan and run Facebook and Instagram campaigns the way a performance agency does: research first, creative made in-house, clean tracking, and decisions taken from data.
+01 Research: We study your buyers, your competitors' ads and what already sells, before any money is spent.
+02 Offer and angles: We shape one clear offer and write several angles to test: price, proof, problem, lifestyle.
+03 Creatives: Posters, reels, UGC-style videos and carousels, made in-house and cut for every placement: feed, stories and reels.
+04 Tracking: Meta Pixel and Conversions API set up correctly, so every lead and sale is counted.
+05 Testing: New creatives start as small tests; the winners get the budget, the rest are switched off.
+06 Scaling and reporting: Budgets grow step by step behind what works, with regular reports in plain language.
+We report only what your ad account shows. No made-up numbers.
 
 /work · end
 Want this for your business? Get a concept for my business /concept
