@@ -36,11 +36,11 @@ Built for Indian businesses, finished to a global standard.
 05 · THE STUDIO
 THE STUDIO
 One studio. Brand to software.
-J&J Intelligence is an AI-first studio based in India. We build what a business needs to sell online: the brand, the website, the ads and the software behind them.
-01 Talk: Tell us about your business on WhatsApp.
-02 Plan: You get a written plan and a concept.
-03 Build: We design and build, with AI for speed.
-04 Launch: You see a private demo, then we go live.
+An AI-first studio. Everything a business needs to sell online, built under one roof.
+01 Talk: Your business, explained on WhatsApp.
+02 Plan: A written plan and a concept.
+03 Build: Designed and built, with AI for speed.
+04 Launch: You see it working. Then we go live.
 
 06 · SELECTED BUILDS
 Selected builds.
@@ -51,7 +51,7 @@ Websites, software and campaigns, made in the studio.
 04 SORATH HOUSE — Website — Concept website · fictional brand
 05 AI CALL AGENT — Software — Working system · private build
 06 AI TRADING DESK — Software — Working system · private build
-07 VAARTA — Software — Studio demo · sample data
+07 VAARTA — Software — Studio concept · sample data
 08 LINKVAULT — Software — Working system · private build
 09 Chanel N°5 — Campaigns — Concept · not commissioned
 10 Air Jordan 1 — Campaigns — Concept · not commissioned
@@ -106,11 +106,11 @@ Eight services. One root.
 
 /services · 05 · Meta Ads
 01 Research
-02 Offer and angles
-03 Creatives
+02 Offer
+03 Creative
 04 Tracking
 05 Testing
-06 Scaling and reporting
+06 Scaling
 See it on the work page → /work#meta-ads
 
 /services · 02 · BEFORE WE BEGIN
@@ -148,10 +148,10 @@ Name, look, website, posters and ads, all made by one studio.
 
 /work · 03 · SOFTWARE
 Software that does the work.
-Real builds and studio demos, shown on screen.
+Real builds and studio concepts, shown on screen.
 01 AI CALL AGENT — AI Call Agents — Working system · private build
 02 AI TRADING DESK — Custom Software & Automation — Working system · private build
-03 VAARTA — Custom Software & Automation — Studio demo · sample data
+03 VAARTA — Custom Software & Automation — Studio concept · sample data
 04 LINKVAULT — Custom Software & Automation — Working system · private build
 
 /work · 04 · CAMPAIGNS · 415 IMAGES
@@ -197,15 +197,15 @@ Self-initiated concept work. Not commissioned by or affiliated with the brands s
 
 /work · 05 · META ADS
 META ADS
-Ads that are planned, tested and scaled, not just boosted.
-We plan and run Facebook and Instagram campaigns the way a performance agency does: research first, creative made in-house, clean tracking, and decisions taken from data.
-01 Research: We study your buyers, your competitors' ads and what already sells, before any money is spent.
-02 Offer and angles: We shape one clear offer and write several angles to test: price, proof, problem, lifestyle.
-03 Creatives: Posters, reels, UGC-style videos and carousels, made in-house and cut for every placement: feed, stories and reels.
-04 Tracking: Meta Pixel and Conversions API set up correctly, so every lead and sale is counted.
-05 Testing: New creatives start as small tests; the winners get the budget, the rest are switched off.
-06 Scaling and reporting: Budgets grow step by step behind what works, with regular reports in plain language.
-We report only what your ad account shows. No made-up numbers.
+Planned. Tested. Scaled.
+Meta ads, run the way a performance agency runs them.
+01 Research: Buyers, competitors and what already sells, before any spend.
+02 Offer: One clear offer. Several angles to test.
+03 Creative: Posters, reels and UGC, made in-house for every placement.
+04 Tracking: Meta Pixel and Conversions API, so every sale is counted.
+05 Testing: Small tests first. Winners get the budget.
+06 Scaling: Budgets grow behind what works. Reports in plain language.
+Only the numbers your ad account shows.
 
 /work · end
 Want this for your business? Get a concept for my business /concept
@@ -286,14 +286,14 @@ Want this for your business? Get a concept for my business /concept
 /work/ai-trading-desk · AI TRADING DESK
 No. 02 · Custom Software & Automation
 Type: Software · Status: Working system · private build
-The brief — For a trader who wants an idea tested before it runs on a demo account.
+The brief — For a trader who wants an idea tested before it runs on a practice account.
 The system — One desk for prices, a strategy lab, backtests, agents and a journal.
 What it does — Takes a strategy in plain words, tests it on past prices after costs, and notes why a trade was entered.
 Want this for your business? Get a concept for my business /concept
 
 /work/vaarta · VAARTA
 No. 03 · Custom Software & Automation
-Type: Voice-first GST accounting · Sector: CAs and small businesses · Status: Design complete · working demo on request within 48 hours
+Type: Voice-first GST accounting · Sector: CAs and small businesses · Status: Design complete. See it working on request, within 48 hours.
 The brief — Designed for CAs and small businesses that still make bills by hand.
 The system — Designed so that invoices, stock and GST returns come from one ledger.
 The build — Designed as a desktop app with voice entry and a check before every return is filed.
