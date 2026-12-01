@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /lab/
+Disallow: /sites/
+
+Sitemap: https://jnjintelligence.com/sitemap.xml
