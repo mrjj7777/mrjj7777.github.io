@@ -48,44 +48,45 @@ Websites, software and campaigns, made in the studio.
 01 MOCHI — Brand — Built by J&J Intelligence · fictional
 02 JALRANG — Brand — Built by J&J Intelligence · fictional
 03 MAIRDOR — Brand — Built by J&J Intelligence · fictional
-04 SORATH HOUSE — Website — Concept website · fictional brand
-05 AI CALL AGENT — Software — Working system · private build
-06 AI TRADING DESK — Software — Working system · private build
-07 VAARTA — Software — Studio concept · sample data
-08 LINKVAULT — Software — Working system · private build
-09 Chanel N°5 — Campaigns — Concept · not commissioned
-10 Air Jordan 1 — Campaigns — Concept · not commissioned
-11 AirPods Max 2 — Campaigns — Concept · not commissioned
-12 La Mer — Campaigns — Concept · not commissioned
-13 VOSS — Campaigns — Concept · not commissioned
-14 Forest Essentials — Campaigns — Concept · not commissioned
-15 ATELIER MORBI — Campaigns — AI-generated · fictional brand
-16 KINETIC ATELIER — Campaigns — AI-generated · fictional brand
-17 MAISON SAAVI — Campaigns — AI-generated · fictional brand
-18 ARVELLE — Campaigns — AI-generated · fictional brand
-19 ATELIER NOOR — Campaigns — AI-generated · fictional brand
-20 KAIRA — Campaigns — AI-generated · fictional brand
-21 VELLARE — Campaigns — AI-generated · fictional brand
-22 DEW THEORY — Campaigns — AI-generated · fictional brand
-23 ORVIN — Campaigns — AI-generated · fictional brand
-24 MIRA ATELIER — Campaigns — AI-generated · fictional brand
-25 ROUGE MAHAL — Campaigns — AI-generated · fictional brand
-26 NOMAD — Campaigns — AI-generated · fictional brand
-27 PEBL — Campaigns — AI-generated · fictional brand
-28 FIZZ — Campaigns — AI-generated · fictional brand
-29 BOUNCE — Campaigns — AI-generated · fictional brand
-30 KAPI — Campaigns — AI-generated · fictional brand
-31 GOO — Campaigns — AI-generated · fictional brand
-32 Zehra Malik — Campaigns — AI-generated · fictional people
-33 Nyra Fernandes — Campaigns — AI-generated · fictional people
-34 Anika Sen — Campaigns — AI-generated · fictional people
-35 Inaya Desai — Campaigns — AI-generated · fictional people
-36 Tara Malhotra — Campaigns — AI-generated · fictional people
-37 Kavya Iyer — Campaigns — AI-generated · fictional people
-38 Aaliya Khanna — Campaigns — AI-generated · fictional people
-39 Vihaan Arora — Campaigns — AI-generated · fictional people
-40 Reyansh Bhatia — Campaigns — AI-generated · fictional people
-41 META ADS — Meta Ads · service — Built by J&J Intelligence · fictional
+04 KINETIC ATELIER — Website — Concept website · fictional brand
+05 SORATH HOUSE — Website — Concept website · fictional brand
+06 AI CALL AGENT — Software — Working system · private build
+07 AI TRADING DESK — Software — Working system · private build
+08 VAARTA — Software — Studio concept · sample data
+09 LINKVAULT — Software — Working system · private build
+10 Chanel N°5 — Campaigns — Concept · not commissioned
+11 Air Jordan 1 — Campaigns — Concept · not commissioned
+12 AirPods Max 2 — Campaigns — Concept · not commissioned
+13 La Mer — Campaigns — Concept · not commissioned
+14 VOSS — Campaigns — Concept · not commissioned
+15 Forest Essentials — Campaigns — Concept · not commissioned
+16 ATELIER MORBI — Campaigns — AI-generated · fictional brand
+17 KINETIC ATELIER — Campaigns — AI-generated · fictional brand
+18 MAISON SAAVI — Campaigns — AI-generated · fictional brand
+19 ARVELLE — Campaigns — AI-generated · fictional brand
+20 ATELIER NOOR — Campaigns — AI-generated · fictional brand
+21 KAIRA — Campaigns — AI-generated · fictional brand
+22 VELLARE — Campaigns — AI-generated · fictional brand
+23 DEW THEORY — Campaigns — AI-generated · fictional brand
+24 ORVIN — Campaigns — AI-generated · fictional brand
+25 MIRA ATELIER — Campaigns — AI-generated · fictional brand
+26 ROUGE MAHAL — Campaigns — AI-generated · fictional brand
+27 NOMAD — Campaigns — AI-generated · fictional brand
+28 PEBL — Campaigns — AI-generated · fictional brand
+29 FIZZ — Campaigns — AI-generated · fictional brand
+30 BOUNCE — Campaigns — AI-generated · fictional brand
+31 KAPI — Campaigns — AI-generated · fictional brand
+32 GOO — Campaigns — AI-generated · fictional brand
+33 Zehra Malik — Campaigns — AI-generated · fictional people
+34 Nyra Fernandes — Campaigns — AI-generated · fictional people
+35 Anika Sen — Campaigns — AI-generated · fictional people
+36 Inaya Desai — Campaigns — AI-generated · fictional people
+37 Tara Malhotra — Campaigns — AI-generated · fictional people
+38 Kavya Iyer — Campaigns — AI-generated · fictional people
+39 Aaliya Khanna — Campaigns — AI-generated · fictional people
+40 Vihaan Arora — Campaigns — AI-generated · fictional people
+41 Reyansh Bhatia — Campaigns — AI-generated · fictional people
+42 META ADS — Meta Ads · service — Built by J&J Intelligence · fictional
 See all work →
 
 07 · APPROVED BY
@@ -127,7 +128,7 @@ How a project runs.
 05 MAINTAIN · Care — You receive: ongoing support as agreed.
 Get a concept for my business /concept
 
-/work · BRANDS 03 · WEBSITES 03 · SOFTWARE 04 · CAMPAIGNS 415 · META ADS
+/work · BRANDS 03 · WEBSITES 05 · SOFTWARE 04 · CAMPAIGNS 415 · META ADS
 01 BRANDS — /work#brands
 02 WEBSITES — /work#websites
 03 SOFTWARE — /work#software
@@ -139,12 +140,14 @@ Three brands, made from zero.
 Name, look, website, posters and ads, all made by one studio.
 01 MOCHI — Lip jelly — Built by J&J Intelligence · fictional — Name & logo · Website · Posters · Video ads · Meta ads → /work/mochi
 02 JALRANG — Bottles — Built by J&J Intelligence · fictional — Name & logo · Website · Product images · Meta ads → /work/jalrang
-03 MAIRDOR — Tiles — Built by J&J Intelligence · fictional — Name & logo · Posters · Video ads · Meta ads → /work/mairdor
+03 MAIRDOR — Tiles — Built by J&J Intelligence · fictional — Name & logo · Website · Posters · Video ads · Meta ads → /work/mairdor
 
 /work · 02 · WEBSITES
-01 JALRANG — Bottles — Concept website · fictional brand — Open the full site: /sites/jalrang/index.html
-02 SORATH HOUSE — Heritage hotel — Concept website · fictional brand — Open the full site: /sites/sorath-house/index.html
-03 MOCHI — Lip jelly — Concept website · fictional brand — Open the full site: /sites/mochi/index.html
+01 KINETIC ATELIER — Clothing — Concept website · fictional brand — Open the full site: https://kinetic-atelier-demo.vercel.app/
+02 MOCHI — Lip jelly — Concept website · fictional brand — Open the full site: /sites/mochi/index.html
+03 MAIRDOR — Tiles — Concept website · fictional brand — Open the full site: https://mairdor-web.vercel.app/
+04 JALRANG — Bottles — Concept website · fictional brand — Open the full site: /sites/jalrang/index.html
+05 SORATH HOUSE — Heritage hotel — Concept website · fictional brand — Open the full site: /sites/sorath-house/index.html
 
 /work · 03 · SOFTWARE
 Software that does the work.
@@ -253,6 +256,7 @@ Type: Brands from Scratch · Business: Tiles · Status: Built by J&J Intelligenc
 A tile brand, made from zero.
 Colours: Sindoor red #9E1B22 · Brass #A9844A · Porcelain #FBF8F4 · Ink #161316
 Type: MAIRDOR’s two poster letterings: an italic serif line and a widely spaced label.
+The website. Open the full site: https://mairdor-web.vercel.app/
 The posters. Tiles shown where they live, on floors and walls.
 MAIRDOR poster “Patan, in Milan.”: a woman in a red shirt sits on a curved counter faced with Patola tiles.
 MAIRDOR poster “Lunch, on a Mughal floor.”: a thali on a low stool over marble tiles with a vine border.
@@ -269,8 +273,14 @@ On Meta.
 AI-generated · fictional people
 Want this for your business? Get a concept for my business /concept
 
+/work/kinetic-atelier · KINETIC ATELIER
+No. 01 · Websites & Online Stores
+Type: Concept website · Business: Clothing · Brand: Fictional · Status: Concept website · fictional brand
+Open the full site: https://kinetic-atelier-demo.vercel.app/
+Want this for your business? Get a concept for my business /concept
+
 /work/sorath-house · SORATH HOUSE
-No. 02 · Websites & Online Stores
+No. 05 · Websites & Online Stores
 Type: Concept website · Business: Heritage hotel · Brand: Fictional · Status: Concept website · fictional brand
 Open the full site: /sites/sorath-house/index.html
 Want this for your business? Get a concept for my business /concept
