@@ -311,11 +311,12 @@ Want this for your business? Get a concept for my business /concept
 /concept · GET A CONCEPT
 Get a concept for my business.
 01 Your business — Tiles & ceramics · Manufacturing · Retail store · D2C & online brand · Fashion & apparel · Beauty & personal care · Food & FMCG · Restaurant & café · Hotel & hospitality · Clinic & healthcare · Real estate · Education & coaching · Jewellery · Professional services · Other
-02 Your goal — More enquiries · More online sales · A brand people remember · Less manual work · Faster replies to customers · Launch something new
-03 What you need — A new brand from scratch · Website · Online store · Posters & ad creatives · Video ads · Meta ads · AI call agent · Custom software & automation · WhatsApp automation · Not sure yet: suggest for me
-04 Where you are — Starting a new brand · Growing an existing business · Selling online, ready to scale
-05 Timeline — Within a month · In 1–3 months · Just exploring
-06 About you — Name · Business name · City · Note (optional)
+02 Who buys from you — Depends on your business
+03 Where enquiries come from today — Word of mouth & referrals · Walk-ins at the shop or showroom · IndiaMART & marketplaces · Instagram & Facebook · Paid ads already · Just starting, none yet
+04 What slows you down most — Depends on your business
+05 What you need — A new brand from scratch · Website · Online store · Posters & ad creatives · Video ads · Meta ads · AI call agent · Custom software & automation · WhatsApp automation · Not sure yet: suggest for me
+06 When you want to start — Within a month · In 1–3 months · Just exploring
+07 About you — Name · Business name · City · Note (optional)
 Message us on WhatsApp: https://wa.me/917984800716
 
 /privacy · Privacy.
