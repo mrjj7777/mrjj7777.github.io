@@ -128,7 +128,7 @@ How a project runs.
 05 MAINTAIN · Care — You receive: ongoing support as agreed.
 Get a concept for my business /concept
 
-/work · BRANDS 03 · WEBSITES 05 · SOFTWARE 04 · CAMPAIGNS 415 · VIDEOS 24 · META ADS
+/work · BRANDS 03 · WEBSITES 05 · SOFTWARE 04 · CAMPAIGNS 415 · VIDEOS 20 · META ADS
 01 BRANDS — /work#brands
 02 WEBSITES — /work#websites
 03 SOFTWARE — /work#software
@@ -144,7 +144,7 @@ Name, look, website, posters and ads, all made by one studio.
 03 MAIRDOR — Tiles — Built by J&J Intelligence · fictional — Name & logo · Website · Posters · Video ads · Meta ads → /work/mairdor
 
 /work · 02 · WEBSITES
-01 KINETIC ATELIER — Clothing — Concept website · fictional brand — Open the full site: https://kinetic-atelier-demo.vercel.app/
+01 KINETIC ATELIER — Clothing — Concept website · fictional brand — Open the full site: https://kinetic-atelier-studio.vercel.app/
 02 MOCHI — Lip jelly — Concept website · fictional brand — Open the full site: /sites/mochi/index.html
 03 MAIRDOR — Tiles — Concept website · fictional brand — Open the full site: https://mairdor-web.vercel.app/
 04 JALRANG — Bottles — Concept website · fictional brand — Open the full site: /sites/jalrang/index.html
@@ -200,31 +200,27 @@ Reyansh Bhatia — AI influencer no. 011 — AI-generated · fictional people �
 Self-initiated concept work. Not commissioned by or affiliated with the brands shown.
 
 /work · 05 · VIDEOS
-Made to be watched. A film trailer, TV ads and UGC, made in the studio.
+Made to be watched. A film trailer, TV ads and UGC, made under one roof.
 THE TRAILER: SIT ANYWHERE — Film trailer — 5:15
 ADS & UGC
 MOCHI · Dadi ki lipstick — UGC — 0:15
-Kurti · Try-on — UGC — 0:17
+Santosh Selection · Ice blue organza — UGC — 0:15
 MAIRDOR · Rishta — TV ad — 0:56
 Saree show · Emerald runway — Film — 0:15
 MOCHI · A soft landing — Motion — 0:11
 Santosh Selection · Kanjivaram GRWM — UGC — 0:15
-Atelier NOOR · Bag unboxing — UGC — 0:15
 Atelier NOOR · Hard to let go — Film — 0:52
-MOCHI · The squish — UGC — 0:15
-Santosh Selection · Buy your dream — TV ad — 0:53
+J&J Intelligence · Morbi launch film — Film — 2:30
 MOCHI · Married in four minutes — UGC — 0:15
 MAIRDOR · Patola, sunlit — Motion — 0:15
 Saree show · Black organza — Film — 0:20
 Wine kurti · Fit check — UGC — 0:15
-Santosh Selection · Bandhani GRWM — UGC — 0:15
-MOCHI · Bag dump — UGC — 0:15
+Santosh Selection · Buy your dream — TV ad — 0:53
 Santosh Selection · Champagne sequin — UGC — 0:20
-MOCHI · Six moods — Motion — 0:23
 Saree · Get ready — UGC — 0:28
-Santosh Selection · Ice blue organza — UGC — 0:15
 Santosh Selection · Pink saree try-on — UGC — 0:15
 MOCHI · They sent six — UGC — 0:15
+Saree showroom · Launch film — Film — 2:08
 Santosh Selection · Unboxing — UGC — 0:15
 
 /work · 06 · META ADS
@@ -254,7 +250,7 @@ MOCHI poster “Gloss”: the pink tube pressed to a woman’s lips, with the wo
 MOCHI poster “left a note”: the pink tube on a basin, under a lipstick kiss on a round mirror.
 MOCHI poster “squish.”: the pink tube held by a red hair claw on a pink terrazzo shelf.
 MOCHI poster “Spin cycle”: a young woman in pink sits on washing machines with the tube in her hand.
-Video ads. Customer-style clips and two motion films. Dadi’s lipstick · Married in four minutes · Squish · They sent six · Bag dump · Soft landing · Closer
+Video ads. Customer-style clips and a motion film. Dadi’s lipstick · Married in four minutes · They sent six · Soft landing
 On Meta.
 AI-generated · fictional people
 Want this for your business? Get a concept for my business /concept
@@ -297,7 +293,7 @@ MAIRDOR poster “A lotus pond, every morning.”: a lamp before a wall of pink 
 MAIRDOR poster “Kutch, in the sun.”: a woman in white with a red sash leans on a curved wall of Lippan tiles.
 MAIRDOR poster “Chettinad, every afternoon.”: a hand plays a wooden counting game on blue and yellow tiles.
 MAIRDOR poster “Pietra dura, printed flat.”: a woman in blue walks down a marble corridor with a vine border.
-Video ads. A film made for TV. The TV ad
+Video ads. A film made for TV. Rishta
 On Meta.
 AI-generated · fictional people
 Want this for your business? Get a concept for my business /concept
@@ -305,7 +301,7 @@ Want this for your business? Get a concept for my business /concept
 /work/kinetic-atelier · KINETIC ATELIER
 No. 01 · Websites & Online Stores
 Type: Concept website · Business: Clothing · Brand: Fictional · Status: Concept website · fictional brand
-Open the full site: https://kinetic-atelier-demo.vercel.app/
+Open the full site: https://kinetic-atelier-studio.vercel.app/
 Want this for your business? Get a concept for my business /concept
 
 /work/sorath-house · SORATH HOUSE
