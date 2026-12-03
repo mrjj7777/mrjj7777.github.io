@@ -128,12 +128,13 @@ How a project runs.
 05 MAINTAIN · Care — You receive: ongoing support as agreed.
 Get a concept for my business /concept
 
-/work · BRANDS 03 · WEBSITES 05 · SOFTWARE 04 · CAMPAIGNS 415 · META ADS
+/work · BRANDS 03 · WEBSITES 05 · SOFTWARE 04 · CAMPAIGNS 415 · VIDEOS 24 · META ADS
 01 BRANDS — /work#brands
 02 WEBSITES — /work#websites
 03 SOFTWARE — /work#software
 04 CAMPAIGNS — /work#campaigns
-05 META ADS — /work#meta-ads
+05 VIDEOS — /work#videos
+06 META ADS — /work#meta-ads
 
 /work · 01 · BRANDS
 Three brands, made from zero.
@@ -198,7 +199,35 @@ Vihaan Arora — AI influencer no. 010 — AI-generated · fictional people — 
 Reyansh Bhatia — AI influencer no. 011 — AI-generated · fictional people — 15 — Curls, film rolls, zero birth records. From Copenhagen to Cappadocia.
 Self-initiated concept work. Not commissioned by or affiliated with the brands shown.
 
-/work · 05 · META ADS
+/work · 05 · VIDEOS
+Made to be watched. A film trailer, TV ads and UGC, made in the studio.
+THE TRAILER: SIT ANYWHERE — Film trailer — 5:15
+ADS & UGC
+MOCHI · Dadi ki lipstick — UGC — 0:15
+Kurti · Try-on — UGC — 0:17
+MAIRDOR · Rishta — TV ad — 0:56
+Saree show · Emerald runway — Film — 0:15
+MOCHI · A soft landing — Motion — 0:11
+Santosh Selection · Kanjivaram GRWM — UGC — 0:15
+Atelier NOOR · Bag unboxing — UGC — 0:15
+Atelier NOOR · Hard to let go — Film — 0:52
+MOCHI · The squish — UGC — 0:15
+Santosh Selection · Buy your dream — TV ad — 0:53
+MOCHI · Married in four minutes — UGC — 0:15
+MAIRDOR · Patola, sunlit — Motion — 0:15
+Saree show · Black organza — Film — 0:20
+Wine kurti · Fit check — UGC — 0:15
+Santosh Selection · Bandhani GRWM — UGC — 0:15
+MOCHI · Bag dump — UGC — 0:15
+Santosh Selection · Champagne sequin — UGC — 0:20
+MOCHI · Six moods — Motion — 0:23
+Saree · Get ready — UGC — 0:28
+Santosh Selection · Ice blue organza — UGC — 0:15
+Santosh Selection · Pink saree try-on — UGC — 0:15
+MOCHI · They sent six — UGC — 0:15
+Santosh Selection · Unboxing — UGC — 0:15
+
+/work · 06 · META ADS
 META ADS
 Planned. Tested. Scaled.
 Meta ads, run the way a performance agency runs them.
